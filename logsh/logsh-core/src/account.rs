@@ -33,6 +33,7 @@ pub fn resolve_account<'a>(
 #[derive(Default, Debug, Clone, PartialEq, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub struct AccountsModel {
+    #[serde(default)]
     pub permissions: Vec<String>,
     pub account_id: uuid::Uuid,
     pub account_name: String,
